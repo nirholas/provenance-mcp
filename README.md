@@ -177,3 +177,42 @@ Not with this server. The ledger is owner-scoped, so `list_agent_actions` and `q
     <a href="https://three.ws">Website</a> · <a href="https://three.ws/changelog">Changelog</a> · <a href="https://github.com/nirholas/three.ws">GitHub</a>
   </sub>
 </p>
+
+<!-- three.ws:growth -->
+## Support the project
+
+If provenance-mcp saves you time, **[star it on GitHub](https://github.com/nirholas/provenance-mcp)**. Stars are how other developers and AI agents find the repositories worth trusting, and they cost you one click.
+
+Know someone who would use it? [Post on X](https://twitter.com/intent/tweet?text=provenance-mcp%3A%20The%20three.ws%20agent%20action-provenance%20log%20over%20MCP%3A%20append-only%2C%20ERC-191-signed%2C%20on-chain-verifiable&url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fprovenance-mcp) · [Share on Bluesky](https://bsky.app/intent/compose?text=provenance-mcp%3A%20The%20three.ws%20agent%20action-provenance%20log%20over%20MCP%3A%20append-only%2C%20ERC-191-signed%2C%20on-chain-verifiable%20https%3A%2F%2Fgithub.com%2Fnirholas%2Fprovenance-mcp) · [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fprovenance-mcp) · [Submit to Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fnirholas%2Fprovenance-mcp&t=provenance-mcp%3A%20The%20three.ws%20agent%20action-provenance%20log%20over%20MCP%3A%20append-only%2C%20ERC-191-signed%2C%20on-chain-verifiable) · [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fprovenance-mcp&title=provenance-mcp%3A%20The%20three.ws%20agent%20action-provenance%20log%20over%20MCP%3A%20append-only%2C%20ERC-191-signed%2C%20on-chain-verifiable)
+
+## Built for AI agents too
+
+Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt). Point an agent at `https://github.com/nirholas/provenance-mcp` and it has the context it needs.
+
+## More from the same author
+
+- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme): the full catalog, grouped by topic
+- [three.ws](https://three.ws): the platform for 3D AI agents with Solana wallets, a skill marketplace and x402 payments
+- Questions or ideas: [open an issue](https://github.com/nirholas/provenance-mcp/issues) or [start a discussion](https://github.com/nirholas/provenance-mcp/discussions)
+
+## Contributors
+
+[![Contributors](https://contrib.rocks/image?repo=nirholas/provenance-mcp)](https://github.com/nirholas/provenance-mcp/graphs/contributors)
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=nirholas/provenance-mcp&type=Date)](https://www.star-history.com/#nirholas/provenance-mcp&Date)
+
+<!-- /three.ws:growth -->
+
+<!-- three.ws:ecosystem -->
+## Part of three.ws
+
+[three.ws](https://three.ws) is a platform for 3D AI agents with Solana wallets: avatars, a skill marketplace, x402 payments and more than seventy MCP servers. `@three-ws/provenance-mcp` is one package from it.
+
+- Documentation site: https://nirholas.github.io/provenance-mcp/
+- npm: https://www.npmjs.com/package/@three-ws/provenance-mcp
+- Canonical source: https://github.com/nirholas/three.ws (this repository is a generated mirror of `packages/provenance-mcp`)
+- Agent-readable summary: [llms.txt](./llms.txt) and [AGENTS.md](./AGENTS.md)
+- Issues and ideas: https://github.com/nirholas/provenance-mcp/issues
+<!-- /three.ws:ecosystem -->
